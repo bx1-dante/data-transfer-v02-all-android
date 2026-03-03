@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Alert</title>
+    <style>
+        body {
+            background-color: black;
+            color: red;
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+        .message {
+            font-size: 40px;
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0% {opacity: 1;}
+            50% {opacity: 0;}
+            100% {opacity: 1;}
+        }
+
+        .prank {
+            font-size: 50px;
+            font-weight: bold;
+            animation: colorBlink 0.7s infinite;
+        }
+        @keyframes colorBlink {
+            0%   { color: red; }
+            20%  { color: yellow; }
+            40%  { color: lime; }
+            60%  { color: cyan; }
+            80%  { color: magenta; }
+            100% { color: orange; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="message">⚠ SYSTEM BREACH DETECTED ⚠</div>
+    <p>Your files are being uploaded...</p>
+
+    <script>
+        // Show prank message after 4 seconds
+        setTimeout(function(){
+            document.body.innerHTML =
+                "<div class='prank'>Files Transferred Successfully! 🌈 Happy Holi 🎉</div>";
+
+            // Close window after 3 more seconds
+            setTimeout(function(){
+                window.close();
+            }, 3000);
+
+        }, 4000);
+    </script>
+
+</body>
+</html>
